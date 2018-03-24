@@ -17,7 +17,7 @@ require(self.scriptPath.."vek_sprite_auto")(self, {
         Animated =          { PosX = -19, PosY = -14, NumFrames = 4 },
         Submerged =         { PosX = -17, PosY = -4 },
         Emerge =            { PosX = -17, PosY = -2 },
-        Death =             { PosX = -14, PosY = 6 },
+        Death =             { },
     },
     {
         Name = "ExampleVekTwo",
@@ -27,7 +27,7 @@ require(self.scriptPath.."vek_sprite_auto")(self, {
         Animated =          { PosX = -19, PosY = -14, NumFrames = 4 },
         Submerged =         { PosX = -17, PosY = -4 },
         Emerge =            { PosX = -17, PosY = -2 },
-        Death =             { PosX = -14, PosY = 6 },
+        Death =             { },
     },
 })
 ```
