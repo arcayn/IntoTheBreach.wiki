@@ -40,9 +40,13 @@ Add declarations for every Vek to be added. The fields are as follows:
 * `Height` - The height of the default sprite on the Vek spritesheet (look at some of the vanilla spritesheets to see what I'm taking about. The sprite on the bottom is Height = 1, and it ascends as you go up the sheet). Defaults to `3` if omitted
 * `Default`, `Animated`, `Submerged`, `Emerge`, `Death` - Animation declarations for each state of the vek. You can specify anything you would be able to specify in any other animation declaration e.g. `Height`, `PosX`, `PosY` and `NumFrames`. Each animation requires files named `filename.png`, `filenamea.png`, `filename_Bw.png`, `filename_emerge.png` and `filename_death.png` respectively in your `Path` defined directory.
 
-Please note that, without any extras defined within the table corresponding to the animations, all Animations apart from `Emerge` will have these properties:
+Please note that, without any extras defined within the table corresponding to the animations, all Animations apart from `Emerge` and `Death` will have these properties:
 
 `{ PosX = -19, PosY = -4, Loop = true, Time = 0.3 }`
+
+`Death` will have these properties:
+
+`{ PosX = -19, PosY = -4, Loop = false, Time = 0.14, NumFrames = 8 }`
 
 And `Emerge` will have these properties
 
